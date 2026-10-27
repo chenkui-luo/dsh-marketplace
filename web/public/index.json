@@ -1,7 +1,7 @@
 {
   "schema": "https://raw.githubusercontent.com/dsh-marketplace/registry/main/schema/plugin.schema.json",
-  "generatedAt": "2026-08-15T06:44:44.646Z",
-  "count": 7,
+  "generatedAt": "2026-10-27T05:27:33.165Z",
+  "count": 8,
   "plugins": [
     {
       "id": "deepseek-harness-for-codex",
@@ -120,6 +120,43 @@
       ],
       "repository": "https://github.com/cpj-dev/dsh-plugin-cc",
       "docs": "https://github.com/cpj-dev/dsh-plugin-cc/blob/main/README.md"
+    },
+    {
+      "id": "dsh-session-attachment-repair",
+      "name": "Session Attachment Repair",
+      "version": "1.0.0",
+      "description": "Settings card that scans DeepSeek Harness sessions whose requests fail because historical attachments are gone, then backs up the log and replaces the dangling references. The same repository also ships the matching Agent Skill.",
+      "descriptionZh": "在设置页扫描并修复那些「能打开、历史也看得到，但每次发消息都失败」的 DSH 会话：定位历史里已丢失的图片／文件附件引用，先备份再把它们替换成文本占位。仓库同时附带同名 Agent Skill。",
+      "author": {
+        "name": "chenkui-luo",
+        "url": "https://github.com/chenkui-luo"
+      },
+      "license": "MIT",
+      "category": "tools",
+      "tags": [
+        "session",
+        "attachment",
+        "repair",
+        "recovery",
+        "skill"
+      ],
+      "compatibility": {
+        "dsh": ">=0.1.0",
+        "platforms": [
+          "windows"
+        ]
+      },
+      "install": {
+        "target": "git",
+        "spec": "github:chenkui-luo/dsh-session-attachment-repair",
+        "command": "dsh plugin --profile {profile} add github:chenkui-luo/dsh-session-attachment-repair"
+      },
+      "verified": false,
+      "maintainers": [
+        "chenkui-luo"
+      ],
+      "repository": "https://github.com/chenkui-luo/dsh-session-attachment-repair",
+      "docs": "https://github.com/chenkui-luo/dsh-session-attachment-repair/blob/main/README.md"
     },
     {
       "id": "dsh-web-ui",
